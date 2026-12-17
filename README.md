@@ -1,6 +1,3 @@
-Sim — você quis dizer **`.md`**. Aqui está o conteúdo **cru do `README.md`**, dentro de um bloco para você copiar diretamente para o GitHub:
-
-````md
 # 🌎 Insight Urbano
 
 > **Transformando acontecimentos cotidianos em conhecimento sobre a vida em sociedade.**
@@ -563,5 +560,4 @@ Consulte os responsáveis pelo projeto antes de reutilizar partes do código em 
 **Insight Urbano**
 
 > *Do conhecimento no campo das ideias para a prática cotidiana.*
-````
 
